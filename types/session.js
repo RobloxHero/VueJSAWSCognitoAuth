@@ -1,0 +1,12 @@
+export const ADD_SESSION = 'addsession',
+  ADD_IDTOKEN = 'addtoken',
+  IS_CONFIRMED = 'isconfirmed',
+  HAS_PROFILE = 'hasprofile',
+  IS_REGISTERED = 'isregistered',
+  ADD_CURRENT_USER = 'addcurrntuser',
+  ADD_USER_DETAILS = 'adduserdetails',
+  NEEDS_PROFILE_UPDATE = 'needsprofileupdate',
+  UPDATE_PROFILE_DETAILS = 'updateprofiledetails',
+  UPDATE_HAS_PROFILE = 'updatehasprofile',
+  ADD_MY_STREAM = 'addmystream',
+  LOGGED_IN = 'loggedIn';
